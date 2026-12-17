@@ -77,4 +77,3 @@ tests/     API, policy, privacy, and behavior tests
 ```
 
 > **Sample data:** The included records are fixtures for local development and testing. Do not use them as real participant data.
-
