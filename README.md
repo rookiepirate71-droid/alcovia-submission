@@ -31,7 +31,7 @@ The model never receives direct database access. The service owns identity check
 Requires Python 3.11 or newer.
 
 ```bash
-cd alcovia-tools
+cd alcovia-submission
 python -m venv .venv
 # Windows: .venv\Scripts\activate
 # macOS / Linux: source .venv/bin/activate
